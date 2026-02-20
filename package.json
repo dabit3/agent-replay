@@ -1,0 +1,47 @@
+{
+  "name": "agent-replay",
+  "version": "1.0.0",
+  "description": "Record, replay, and test AI agent sessions for behavioral regression testing",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "agent-replay": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc -w",
+    "test": "node --test dist/**/*.test.js",
+    "lint": "eslint src",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "testing",
+    "replay",
+    "regression",
+    "llm",
+    "behavioral-testing"
+  ],
+  "author": "dabit3",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "diff": "^5.2.0",
+    "express": "^4.18.2",
+    "fast-json-stable-stringify": "^2.1.0",
+    "glob": "^10.3.10",
+    "http-proxy-middleware": "^2.0.6",
+    "yaml": "^2.3.4"
+  },
+  "devDependencies": {
+    "@types/diff": "^5.0.9",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
